@@ -1,0 +1,23 @@
+/* Small primitives shared by service pages. Each page sets its own composition. */
+.ticks{list-style:none;padding:0;margin:0}
+.ticks li{position:relative;padding:var(--s4) 0 var(--s4) var(--s6);margin:0;border-bottom:1px solid var(--grey)}
+.ticks li::before{content:"";position:absolute;left:2px;top:calc(var(--s4) + .5em);width:12px;height:6px;border:solid var(--red);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+.section--ink .ticks li{border-color:#45403f}
+.section--ink .ticks li::before{border-color:var(--orange-soft)}
+.uses{margin:0}
+.uses>div{padding:var(--s4) 0;border-bottom:1px solid var(--grey)}
+.section--ink .uses>div{border-color:#45403f}
+.uses dt{font-weight:800}
+.uses dd{margin:var(--s1) 0 0;color:var(--mute)}
+.section--ink .uses dd{color:var(--mute-dark)}
+.figcap,figure figcaption{font-size:var(--t-small);color:var(--mute);margin-top:var(--s4)}
+table.data{width:100%;border-collapse:collapse;font-size:.9375rem;line-height:1.5}
+table.data th,table.data td{text-align:left;vertical-align:top;padding:var(--s4) var(--s4) var(--s4) 0;border-bottom:1px solid var(--grey)}
+table.data thead th{border-bottom:2px solid var(--ink)}
+@media (max-width:640px){
+  table.data thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  table.data,table.data tbody,table.data tr,table.data th,table.data td{display:block}
+  table.data tr{padding:var(--s4) 0;border-bottom:1px solid var(--grey)}
+  table.data th,table.data td{border:0;padding:var(--s1) 0}
+  table.data td[data-label]::before{content:attr(data-label) ": ";font-weight:700}
+}

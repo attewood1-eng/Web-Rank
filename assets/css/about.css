@@ -1,0 +1,24 @@
+.ab-hero{padding-block:var(--s9) var(--section)}
+.ab-hero h1{margin-bottom:var(--s8)}
+.ab-columns{columns:1}
+@media (min-width:900px){.ab-columns{columns:2;column-gap:var(--s7)}.ab-columns p{break-inside:avoid}}
+.beliefs{list-style:none;padding:0;margin:var(--s7) 0 0}
+.beliefs li{display:grid;gap:var(--s4) var(--s7);margin:0;padding-block:var(--s7);border-top:1px solid var(--grey)}
+.beliefs li:last-child{padding-bottom:0}
+.beliefs p{margin:0;max-width:30em}
+.beliefs .beliefs__claim{font-size:clamp(2rem,4.8vw,4rem);font-weight:700;letter-spacing:-.04em;line-height:1.04}
+@media (min-width:900px){
+  .beliefs li{grid-template-columns:7fr 5fr;align-items:end}
+  .beliefs li:nth-child(2){grid-template-columns:5fr 7fr}
+  .beliefs li:nth-child(2) p:first-child{order:2;text-align:right}
+}
+.matrix{width:100%;border-collapse:collapse;table-layout:fixed}
+.matrix th,.matrix td{padding:var(--s4) 0;border-bottom:1px solid #45403f;text-align:center}
+.matrix th:first-child{text-align:left;width:58%}
+.matrix thead th{font-size:var(--t-small);color:var(--mute-dark);border-color:var(--white)}
+.matrix tbody th{font-weight:600;line-height:1.4;padding-right:var(--s3)}
+.matrix tbody th a{text-decoration:none}
+.matrix tbody th a:hover{text-decoration:underline}
+.dot{display:inline-block;width:14px;height:14px;border-radius:2px;background:var(--orange)}
+.founders-wide{max-width:1040px;margin-inline:auto}
+@media (max-width:420px){.matrix{font-size:.875rem}}

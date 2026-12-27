@@ -1,0 +1,24 @@
+.cs-hero{padding-block:var(--s9)}
+.cs-hero__context{font-weight:700;color:var(--orange-soft);margin-bottom:var(--s5)}
+.cs-hero h1{margin-bottom:var(--s8)}
+.cs-hero .figures{max-width:980px;margin-bottom:var(--s5)}
+.cs-proof figure{margin:0}
+.cs-proof button{display:block;width:100%;padding:0;border:1px solid var(--grey);background:var(--white);cursor:zoom-in}
+.cs-proof button img{width:100%}
+.cs-proof figcaption{margin-top:var(--s4);color:var(--mute);font-size:var(--t-small)}
+.cs-proof__tiles{display:none}
+.chapters ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.chapters li{margin:0;border-bottom:1px solid var(--grey)}
+.chapters a{display:block;padding:var(--s3) 0;text-decoration:none;font-weight:600;color:var(--mute);min-height:44px}
+.chapters a[aria-current="true"]{color:var(--red);font-weight:800}
+.chapter{padding-bottom:var(--s8)}
+.chapter:last-child{padding-bottom:0}
+.chapter h2{font-size:clamp(1.6rem,3vw,2.4rem)}
+.cs-body .chapter h3{margin-top:var(--s6)}
+@media (max-width:899px){
+  .chapters ul{display:flex;flex-wrap:wrap;gap:var(--s2);border:0}
+  .chapters li{border:0}
+  .chapters a{border:1.5px solid var(--grey);border-radius:var(--r);padding:var(--s2) var(--s3)}
+  .cs-proof__tiles{display:block;width:100%;margin-bottom:var(--s4)}
+  .cs-hero h1{font-size:clamp(1.65rem,8vw,2.6rem)}
+}
